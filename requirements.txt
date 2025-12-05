@@ -1,0 +1,22 @@
+numpy
+scipy
+scikit-learn
+scikit-image
+matplotlib
+pandas
+
+# Audio processing
+audioread
+librosa
+pooch
+
+# Deep learning
+tensorflow
+
+# API
+fastapi
+uvicorn
+
+# Utils
+joblib
+sounddevice

@@ -1,0 +1,49 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data folders (raw + sliced)
+new_data/
+new_data_sliced/
+
+# Model files
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.pb
+*.pt
+*.pth
+saved_models/
+models/
+
+# Logs
+*.log
+logs/
+tensorboard/
+
+# Environment files (sensitive)
+.env
+*.key
+*.secret
+config.json
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.pytest_cache/
